@@ -17,4 +17,4 @@ Otprilike je poznat plan i za treću sedmicu razvoja:
 
 Stanje programa nakon prve sedmice:
 
-[[https://github.com//matfija/Klikerche/blob/master/snimci/01_(2018-11-10).gif|alt=Gif za prvu sedmicu|height=500px]]
+[[https://github.com/matfija/Klikerche/blob/master/snimci/01_(2018-11-10).gif|alt=Gif za prvu sedmicu|height=500px]]
